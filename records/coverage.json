@@ -1,0 +1,41 @@
+[
+  {
+    "id": "notice-a",
+    "region": "a",
+    "service": "observations",
+    "event": "e-7",
+    "interval": [
+      20,
+      25
+    ]
+  },
+  {
+    "id": "duplicate-1",
+    "region": "joint",
+    "service": "observations",
+    "event": "e-7",
+    "interval": [
+      20,
+      25
+    ]
+  },
+  {
+    "id": "gap-b",
+    "region": "b",
+    "interval": [
+      24,
+      27
+    ],
+    "cover": "unknown"
+  },
+  {
+    "id": "late-b",
+    "region": "b",
+    "interval": [
+      24,
+      27
+    ],
+    "cover": "partial",
+    "received": 34
+  }
+]

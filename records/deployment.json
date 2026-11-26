@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ack-a",
+    "region": "a",
+    "revision": "rule-new",
+    "effective": 30
+  },
+  {
+    "id": "queued-b",
+    "region": "b",
+    "revision": "rule-new",
+    "accepted": true,
+    "effective": null
+  },
+  {
+    "id": "historical-b",
+    "region": "b",
+    "revision": "rule-old",
+    "detected": "device-p",
+    "recorded": 26
+  }
+]

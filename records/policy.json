@@ -1,0 +1,32 @@
+[
+  {
+    "id": "rule-old",
+    "applies": [
+      "a",
+      "b"
+    ],
+    "unit": "device",
+    "protected": [
+      "observations"
+    ]
+  },
+  {
+    "id": "rule-new",
+    "applies": [
+      "a",
+      "b"
+    ],
+    "unit": "service",
+    "protected": [
+      "observations",
+      "metadata"
+    ],
+    "scope": "migration"
+  },
+  {
+    "id": "approve-a",
+    "region": "a",
+    "revision": "rule-new",
+    "state": "confirmed"
+  }
+]
